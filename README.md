@@ -12,10 +12,12 @@ Windows 10 or 11, 64-bit, about 117 MB.
 
 | Key | |
 |---|---|
-| Left mouse | chop, or throw a log when your arms are full |
-| E | pick up, sell, open the shop |
+| Left mouse | chop. With wood in your arms: hold to throw further, click to drop it |
+| E | pick up, sell, open the shop, drive the hauling sled |
 | WASD, Shift | walk, run |
-| Esc | settings |
+| Ctrl | crouch |
+| Tab | skills |
+| Esc | settings and friends |
 
 <div dir="rtl">
 
@@ -30,6 +32,7 @@ Windows 10 or 11, 64-bit, about 117 MB.
 | Wood Chopping Sound Pack by Mo'ad (yuralria) | axe hits, cracks, falling tree, logs, branches | https://yuralria.itch.io/wood-gathering-sound-pack | any project, no credit needed; do not resell the files unaltered |
 | Snow Foley V.1 by OodePatch | footsteps, falling snow | https://oodepatch.itch.io/sound-assests-sfx-snow-foley-v1 | personal and commercial projects, no credit needed; do not repackage |
 | The Designer's Choice - WIND by Nicholas A. Judy | wind, axe swing | https://nicholasjudy567.itch.io/the-designers-choice-wind | royalty-free, personal and commercial, credit optional |
+| Chainsaw recordings 0982 and 0983 by Joseph Sardin | chainsaw: rope, start, idling, revving, cutting | https://bigsoundbank.com | CC0 |
 | Human Base Meshes, realistic hand (Dan Ulrich) | shape under the gloves | https://www.blender.org/download/demo-files/ | CC0 |
 | Leather033A, Fabric063 | glove and sleeve grain | https://ambientcg.com | CC0 |
 | Alfa Slab One, Barlow Condensed | text | Google Fonts | SIL Open Font License 1.1 |
